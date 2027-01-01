@@ -3,7 +3,7 @@ class Solution:
         arr = []
 
         for n in nums1:
-            if n in nums2:
+            if n in nums2 and n not in arr:
                 arr.append(n)
 
-        return list(set(arr))
+        return arr
